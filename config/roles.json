@@ -1,0 +1,29 @@
+{
+  "roles": [
+    {
+      "name": "HelpDesk",
+      "localGroups": [
+        "Remote Desktop Users",
+        "Users"
+      ],
+      "folderPermissions": [
+        {
+          "path": "C:\\Support",
+          "rights": "M"
+        }
+      ]
+    },
+    {
+      "name": "Engineer",
+      "localGroups": [
+        "Administrators"
+      ],
+      "folderPermissions": [
+        {
+          "path": "C:\\Projects",
+          "rights": "F"
+        }
+      ]
+    }
+  ]
+}

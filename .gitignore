@@ -1,0 +1,14 @@
+﻿# Build / runtime artifacts
+logs/
+reports/
+DemoData/
+Backups/
+*.zip
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
